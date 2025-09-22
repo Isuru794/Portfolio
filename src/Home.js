@@ -122,7 +122,7 @@ const Home = () => {
 </section>
 
       <footer className="footer">
-        <p>&copy; {new Date().getFullYear()} Isuru Dev. All rights reserved.</p>
+        <p>&copy; {new Date().getFullYear()} Isuru Dev. All rights reserved</p>
       </footer>
     </>
   );
