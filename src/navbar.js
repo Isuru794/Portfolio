@@ -2,6 +2,8 @@ import React, { useEffect } from 'react';
 import './Navbar.css';
 import { NavLink } from 'react-router-dom';
 
+import logo11 from './img/logo11.png';
+
 const Navbar = () => {
   useEffect(() => {
     const hamburger = document.querySelector('.hamburger-menu');
@@ -40,7 +42,10 @@ const Navbar = () => {
   return (
     <nav className="navbar">
       <div className="navbar-logo">
-        <img src="./img/logo11.png" alt="Logo" />
+     <img src={logo11} alt="logo11" />
+
+
+
       </div>
       
       {/* Hamburger Menu Button */}

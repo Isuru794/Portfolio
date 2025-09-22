@@ -3,6 +3,18 @@ import React, { useState } from 'react';
 import Hero from './components/Hero'; // Import the new Hero component
 import './Home.css';
 
+
+import htmlIcon from './img/html.png';
+import cssIcon from './img/css.png';
+import jsIcon from './img/js.png';
+import reactIcon from './img/react.png';
+import bootstrapIcon from './img/bootstrap.png';
+import nodeIcon from './img/nodejs.png';
+import mysqlIcon from './img/mysql.png';
+import phpIcon from './img/php.png';
+import laravelIcon from './img/laravel.png';
+
+
 const Home = () => {
   const [showSoftSkills, setShowSoftSkills] = useState(false);
 
@@ -91,20 +103,20 @@ const Home = () => {
     {/* Frontend Section */}
     <div className="center-node frontend-main">Frontend</div>
     <div className="frontend-skills"> {/* This is the new container */}
-      <img src="./img/html.png" className="skill-item skill-html" alt="HTML5" title="HTML5" />
-      <img src="/img/css.png" className="skill-item skill-css" alt="CSS3" title="CSS3" />
-      <img src="/img/js.png" className="skill-item skill-js" alt="JavaScript" title="JavaScript" />
-      <img src="/img/react.png" className="skill-item skill-react" alt="React" title="React" />
-      <img src="/img/bootstrap.png" className="skill-item skill-bootstrap" alt="Bootstrap" title="Bootstrap" />
+       <img src={htmlIcon} className="skill-item skill-html" alt="HTML5" title="HTML5" />
+  <img src={cssIcon} className="skill-item skill-css" alt="CSS3" title="CSS3" />
+  <img src={jsIcon} className="skill-item skill-js" alt="JavaScript" title="JavaScript" />
+  <img src={reactIcon} className="skill-item skill-react" alt="React" title="React" />
+  <img src={bootstrapIcon} className="skill-item skill-bootstrap" alt="Bootstrap" title="Bootstrap" />
     </div>
 
     {/* Backend Section */}
     <div className="center-node backend-main">Backend</div>
     <div className="backend-skills"> {/* This is the new container */}
-      <img src="/img/nodejs.png" className="skill-item skill-node" alt="Node.js" title="Node.js" />
-      <img src="/img/mysql.png" className="skill-item skill-mysql" alt="MySQL" title="MySQL" />
-      <img src="/img/php.png" className="skill-item skill-php" alt="PHP" title="PHP" />
-      <img src="/img/laravel.png" className="skill-item skill-laravel" alt="Laravel" title="Laravel" />
+       <img src={nodeIcon} className="skill-item skill-node" alt="Node.js" title="Node.js" />
+  <img src={mysqlIcon} className="skill-item skill-mysql" alt="MySQL" title="MySQL" />
+  <img src={phpIcon} className="skill-item skill-php" alt="PHP" title="PHP" />
+  <img src={laravelIcon} className="skill-item skill-laravel" alt="Laravel" title="Laravel" />
     </div>
   </div>
 </section>

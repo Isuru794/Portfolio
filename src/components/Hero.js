@@ -3,6 +3,8 @@ import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import './Hero.css'; // You can keep the same Home.css or create a new Hero.css
 
+import hero_image from '../img/hero-image.png';
+
 const Hero = () => {
   const navigate = useNavigate();
 
@@ -21,7 +23,7 @@ const Hero = () => {
         </button>
       </div>
       <div className="hero-image">
-        <img src="/img/hero-image.png" alt="Hero" />
+          <img src={hero_image} alt="hero_image" />
       </div>
     </section>
   );

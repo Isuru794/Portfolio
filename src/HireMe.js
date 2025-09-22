@@ -2,6 +2,11 @@ import React from 'react';
 import './HireMe.css';
 import { FaPhoneAlt, FaEnvelope, FaGithub, FaLinkedin, FaFacebookMessenger } from 'react-icons/fa';
 
+import githubIcon from './img/github.png';
+import linkedinIcon from './img/linkedin.png';
+
+
+
 const HireMe = () => {
   const handleWhatsApp = () => {
     const message = encodeURIComponent("Hi Isuru, I would like to connect with you!");
@@ -42,10 +47,10 @@ const HireMe = () => {
     <h4>Find Me</h4>
     <div className="social-icons">
       <a href="https://github.com/isuru794" target="_blank" rel="noopener noreferrer">
-        <img src="/img/github.png" alt="GitHub" />
+        <img src={githubIcon} alt="GitHub" />
       </a>
       <a href="https://www.linkedin.com/in/isuru-sumedha-7288b2263/" target="_blank" rel="noopener noreferrer">
-        <img src="/img/linkedin.png" alt="LinkedIn" />
+        <img src={linkedinIcon} alt="LinkedIn" />
       </a>
      
     </div>

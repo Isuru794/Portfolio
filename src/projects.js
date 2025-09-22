@@ -1,11 +1,38 @@
 import React, { useState } from 'react';
 import './projects.css';
 
+// Import images from src/img
+import posMain from './img/POS-main.png';
+import posSs1 from './img/pos-ss1.png';
+import posSs2 from './img/pos-ss2.png';
+import posSs3 from './img/pos-ss3.png';
+import posSs0 from './img/pos-ss0.png';
+import posSs5 from './img/pos-ss5.png';
+import posSs8 from './img/POS-ss8.png';
+import posSs9 from './img/POS-ss9.png';
+import posSs6 from './img/pos-ss6.png';
+
+import apptotaMain from './img/apptota-main.png';
+import apptotaSs1 from './img/apptota-ss1.png';
+import apptotaSs2 from './img/apptota-ss2.png';
+import apptotaSs3 from './img/apptota-ss3.png';
+import apptotaSs4 from './img/apptota-ss4.png';
+import apptotaSs5 from './img/apptota-ss5.png';
+import apptotaSs6 from './img/apptota-ss6.png';
+
+import metroMain from './img/metromart.png';
+import metroSs1 from './img/metromart-ss1.png';
+import metroSs2 from './img/metromart-ss2.png';
+import metroSs3 from './img/metromart-ss3.png';
+import metroSs4 from './img/metromart-ss4.png';
+import metroSs5 from './img/metromart-ss5.png';
+import metroSs6 from './img/metromart-ss6.png';
+
 const projects = [
   {
     id: 1,
     title: 'Quick-Bill POS System',
-    mainImage: '/img/POS-main.png',
+    mainImage: posMain,
     description:
       'Quick-Bill is a simple POS (Point of Sale) system made for small businesses. It helps to print invoices, check past transactions, and create transaction reports.',
     functions: [
@@ -16,16 +43,7 @@ const projects = [
       'Easy checkout process',
       'Simple settings to add company name, address, and contact info',
     ],
-    screenshots: [
-      '/img/pos-ss1.png',
-      '/img/pos-ss2.png',
-      '/img/pos-ss3.png',
-      '/img/pos-ss0.png',
-      '/img/pos-ss5.png',
-      '/img/POS-ss8.png',
-      '/img/POS-ss9.png',
-      '/img/pos-ss6.png',
-    ],
+    screenshots: [posSs1, posSs2, posSs3, posSs0, posSs5, posSs8, posSs9, posSs6],
     technologies: {
       frontend: ['HTML', 'CSS', 'JavaScript'],
       backend: ['PHP', 'MySQL'],
@@ -33,26 +51,25 @@ const projects = [
     },
   },
   {
-    id: 3,
-    title: 'Apptota Solutions Company Website',
-    mainImage: '/img/apptota-main.png',
-    description: 'A professional company website for Apptota Solutions, designed to showcase services, portfolio, and contact information. The website is responsive and reflects the brand’s modern identity. It is already live at apptota.com.',
-    functions: ['Company introduction section', 'Services showcase', 'Contact form', 'User login option' , 'Responsive layout'],
-    screenshots: [ '/img/apptota-ss1.png' , '/img/apptota-ss2.png' , '/img/apptota-ss3.png' , '/img/apptota-ss4.png' , '/img/apptota-ss5.png', '/img/apptota-ss6.png'],
-    technologies: ['HTML', 'CSS', 'JavaScript', 'PHP'],
-  },
-  {
     id: 2,
     title: 'MetroMart Supermarket Landing Page',
-    mainImage: '/img/metromart.png',
-    description: 'A modern, well-designed landing page for MetroMart Supermarket, showcasing the interface for an e-commerce platform. The page includes sections like product categories, promotions, and contact information. This is a front-end-only interface, already hosted on metromartmakola.com.',
+    mainImage: metroMain,
+    description:
+      'A modern, well-designed landing page for MetroMart Supermarket, showcasing the interface for an e-commerce platform. The page includes sections like product categories, promotions, and contact information. This is a front-end-only interface, already hosted on metromartmakola.com.',
     functions: ['Responsive layout', 'Product category display', 'Promotions section', 'Contact information'],
-    screenshots: ['/img/metromart-ss1.png', '/img/metromart-ss2.png' , '/img/metromart-ss3.png' 
-         , '/img/metromart-ss4.png' , , '/img/metromart-ss5.png' , '/img/metromart-ss6.png'],
+    screenshots: [metroSs1, metroSs2, metroSs3, metroSs4, metroSs5, metroSs6],
     technologies: ['HTML', 'CSS', 'JavaScript'],
-  }
- 
-  
+  },
+  {
+    id: 3,
+    title: 'Apptota Solutions Company Website',
+    mainImage: apptotaMain,
+    description:
+      'A professional company website for Apptota Solutions, designed to showcase services, portfolio, and contact information. The website is responsive and reflects the brand’s modern identity. It is already live at apptota.com.',
+    functions: ['Company introduction section', 'Services showcase', 'Contact form', 'User login option', 'Responsive layout'],
+    screenshots: [apptotaSs1, apptotaSs2, apptotaSs3, apptotaSs4, apptotaSs5, apptotaSs6],
+    technologies: ['HTML', 'CSS', 'JavaScript', 'PHP'],
+  },
 ];
 
 const Projects = () => {

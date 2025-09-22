@@ -1,14 +1,17 @@
 import React, { useState, useEffect } from 'react';
 import './About_me.css';
 
+
+import about2 from './img/about2.jpeg';
+import about3 from './img/about3.jpg';
+
+
 function AboutMe() {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
   const [isExpanded, setIsExpanded] = useState(false);
 
-  const images = [
-    '/img/about2.jpeg',
-    '/img/about3.jpg',
-  ];
+  const images = [about2, about3];
+
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -40,12 +43,13 @@ function AboutMe() {
       <div className="about-me-right">
         <div className="image-slider">
           {images.map((src, index) => (
-            <img
-              key={index}
-              src={src}
-              alt={`About me ${index}`}
-              className={`slider-image ${currentImageIndex === index ? 'active' : ''}`}
-            />
+           <img
+  key={index}
+  src={src}
+  alt={`About me ${index}`}
+  className={`slider-image ${currentImageIndex === index ? 'active' : ''}`}
+/>
+
           ))}
         </div>
       </div>
