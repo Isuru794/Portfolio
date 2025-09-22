@@ -1,0 +1,6 @@
+{
+  "build": {
+    "env": {},
+    "npmRunBuild": "npm install --legacy-peer-deps && npm run build"
+  }
+}
